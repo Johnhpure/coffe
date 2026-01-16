@@ -1,6 +1,5 @@
 .ace-tool/
 .claude/
-admin-web/
 node_modules/
 .DS_Store
 *.log
