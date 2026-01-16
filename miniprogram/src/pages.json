@@ -1,0 +1,115 @@
+{
+  "pages": [
+    {
+      "path": "pages/tabbar/home/index",
+      "style": {
+        "navigationBarTitleText": "Starbucks",
+        "navigationBarBackgroundColor": "#00704A",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/tabbar/menu/index",
+      "style": {
+        "navigationBarTitleText": "Menu",
+        "navigationBarBackgroundColor": "#ffffff",
+        "navigationBarTextStyle": "black",
+        "disableScroll": true
+      }
+    },
+    {
+      "path": "pages/tabbar/order/index",
+      "style": {
+        "navigationBarTitleText": "Orders",
+        "navigationBarBackgroundColor": "#ffffff",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/tabbar/mine/index",
+      "style": {
+        "navigationBarTitleText": "Me",
+        "navigationBarBackgroundColor": "#ffffff",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/subpages/goods/detail",
+      "style": {
+        "navigationBarTitleText": "Product Detail",
+        "navigationBarBackgroundColor": "#ffffff",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/subpages/checkout/cart",
+      "style": {
+        "navigationBarTitleText": "Cart",
+        "navigationBarBackgroundColor": "#ffffff",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/subpages/checkout/confirm",
+      "style": {
+        "navigationBarTitleText": "Confirm Order",
+        "navigationBarBackgroundColor": "#ffffff",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/subpages/checkout/status",
+      "style": {
+        "navigationBarTitleText": "Order Status",
+        "navigationBarBackgroundColor": "#ffffff",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/subpages/address/list",
+      "style": {
+        "navigationBarTitleText": "My Addresses",
+        "navigationBarBackgroundColor": "#ffffff",
+        "navigationBarTextStyle": "black"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "Coffee Shop",
+    "navigationBarBackgroundColor": "#ffffff",
+    "backgroundColor": "#f5f5f5"
+  },
+  "tabBar": {
+    "color": "#8c8c8c",
+    "selectedColor": "#00704A",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/tabbar/home/index",
+        "text": "Home",
+        "iconPath": "static/icons/home.png",
+        "selectedIconPath": "static/icons/home-active.png"
+      },
+      {
+        "pagePath": "pages/tabbar/menu/index",
+        "text": "Menu",
+        "iconPath": "static/icons/menu.png",
+        "selectedIconPath": "static/icons/menu-active.png"
+      },
+      {
+        "pagePath": "pages/tabbar/order/index",
+        "text": "Orders",
+        "iconPath": "static/icons/order.png",
+        "selectedIconPath": "static/icons/order-active.png"
+      },
+      {
+        "pagePath": "pages/tabbar/mine/index",
+        "text": "Me",
+        "iconPath": "static/icons/mine.png",
+        "selectedIconPath": "static/icons/mine-active.png"
+      }
+    ]
+  }
+}
